@@ -8,8 +8,9 @@
  *  (devType 11/18/20/21/22) use a different atType enum and different
  *  modeAndSettingIdStr manifests and are deliberately NOT handled here.
  *
- *  Credits and license: see README.md. The AC Infinity cloud protocol details
- *  used here were reverse engineered - see the acknowledgements there.
+ *  Licensed under the MIT License. See LICENSE.
+ *  The AC Infinity cloud protocol details used here were reverse engineered - see
+ *  the acknowledgements in README.md.
  */
 
 import groovy.json.JsonSlurper

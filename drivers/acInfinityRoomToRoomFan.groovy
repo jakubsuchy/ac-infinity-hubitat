@@ -5,8 +5,9 @@
  *  "AC Infinity Connect" -- this driver only holds capabilities and translates
  *  commands into calls on the parent.
  *
- *  Credits and license: see README.md. The AC Infinity cloud protocol details
- *  used here were reverse engineered - see the acknowledgements there.
+ *  Licensed under the MIT License. See LICENSE.
+ *  The AC Infinity cloud protocol details used here were reverse engineered - see
+ *  the acknowledgements in README.md.
  */
 
 metadata {

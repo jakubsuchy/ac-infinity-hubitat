@@ -4,7 +4,7 @@
     "author": "Jimmy Suchy",
     "version": "0.1.0",
     "dateReleased": "2026-12-13",
-    "license": "Apache-2.0",
+    "license": "MIT",
     "releaseNotes": "Initial release. Room-to-room / through-wall fans (devType 33, e.g. AC-TWT6): power, fan speed, direction, mode, inside/outside temperature.",
     "documentationLink": "https://github.com/jakubsuchy/ac-infinity-hubitat/blob/main/README.md",
     "communityLink": "",
