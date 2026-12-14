@@ -1,5 +1,7 @@
 # ac-infinity-hubitat
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Unofficial [Hubitat Elevation](https://hubitat.com) integration for **AC Infinity
 room-to-room / through-wall fans**. It targets `devType 33` and is confirmed against an
 **AC-TWT6** (`devCode 0VC13`, firmware 3.0.31).
@@ -209,5 +211,9 @@ change without notice and break this integration.
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Released under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Jakub Suchy. You can use, modify and redistribute this code, including
+commercially, as long as the copyright notice and permission notice stay with it. There is no
+warranty. See [LICENSE](LICENSE) for the full text.
 
