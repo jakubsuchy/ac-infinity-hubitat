@@ -1,0 +1,31 @@
+{
+    "packageName": "AC Infinity Room-to-Room Fan",
+    "minimumHEVersion": "2.3.6",
+    "author": "Jimmy Suchy",
+    "version": "0.1.0",
+    "dateReleased": "2026-12-13",
+    "license": "Apache-2.0",
+    "releaseNotes": "Initial release. Room-to-room / through-wall fans (devType 33, e.g. AC-TWT6): power, fan speed, direction, mode, inside/outside temperature.",
+    "documentationLink": "https://github.com/jakubsuchy/ac-infinity-hubitat/blob/main/README.md",
+    "communityLink": "",
+    "apps": [
+        {
+            "id": "9f2c1b4e-6d31-4a0f-9c58-1e7a3b5d8c01",
+            "name": "AC Infinity Connect",
+            "namespace": "jsuchy",
+            "location": "https://raw.githubusercontent.com/jakubsuchy/ac-infinity-hubitat/main/apps/acInfinityConnect.groovy",
+            "required": true,
+            "primary": true,
+            "oauth": false
+        }
+    ],
+    "drivers": [
+        {
+            "id": "b7e4a8d2-3c95-4f61-8b0e-72d5c9a1f403",
+            "name": "AC Infinity Room-to-Room Fan",
+            "namespace": "jsuchy",
+            "location": "https://raw.githubusercontent.com/jakubsuchy/ac-infinity-hubitat/main/drivers/acInfinityRoomToRoomFan.groovy",
+            "required": true
+        }
+    ]
+}
